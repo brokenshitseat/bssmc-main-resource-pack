@@ -1,0 +1,1 @@
+# bssmc-main-resource-pack
